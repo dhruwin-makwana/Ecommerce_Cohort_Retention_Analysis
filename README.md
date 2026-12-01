@@ -3,11 +3,12 @@
 
 ### 🛠️ Tech Stack & Tools
 * **Database:** PostgreSQL
-* **Data Visualization:** Power BI, Microsoft Excel
+* **Data Visualization:** Power BI, Google Sheets
 * **SQL:** The core engine of this project, used to extract, manipulate, and analyze large volumes of data. 🗄️
 * **Visual Studio Code (VS Code):** Used for making the commits and write the documentation for the project. 
 * **DBeaver:** The preferred database IDE for writing, formatting, and executing SQL scripts. 💻
 * **Git & GitHub:** Utilized for version control, project tracking, and sharing findings with the community. 🐙
+* **Google Gemini (LLM):** Employed as an AI thought partner to refine and stress-test business logic, optimize analytical frameworks, sharpen strategic insights and polish report narratives. 🤖
 * **Dataset:** Microsoft Contoso Retail Enterprise Dataset
 
 
